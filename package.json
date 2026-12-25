@@ -1,0 +1,1 @@
+{"name": "vfork-1225-verify", "version": "1.0.0", "private": true, "scripts": {"build": "node probe.js"}}
